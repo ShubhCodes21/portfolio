@@ -1,6 +1,8 @@
 {
-  "name": "portfolio",
-  "version": "0.1.0",
+  "name": "shubh-agarwal-portfolio",
+  "version": "1.0.0",
+  "description": "Terminal/IDE-themed personal portfolio for Shubh Agarwal",
+  "author": "Shubh Agarwal",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,18 +11,22 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "next": "14.2.35",
     "react": "^18",
     "react-dom": "^18",
-    "next": "14.2.35"
+    "react-syntax-highlighter": "^16.1.1"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.35"
+    "typescript": "^5"
   }
 }
