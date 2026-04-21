@@ -37,7 +37,7 @@ export default function HeroSection() {
     },
     {
       prompt: "echo $STATUS",
-      output: "Currently building Pocket Survivor",
+      output: "Currently building Padhoge Likhoge Banoge Nawaab",
       delay: 0,
     },
     {

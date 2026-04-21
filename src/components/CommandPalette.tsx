@@ -25,7 +25,7 @@ export default function CommandPalette({ open, onClose }: CommandPaletteProps) {
     { id: "education", label: "Go to Education", section: "Navigation", icon: GraduationCap, action: () => scrollTo("#education") },
     { id: "skills", label: "Go to Skills", section: "Navigation", icon: Code, action: () => scrollTo("#skills") },
     { id: "projects", label: "Go to Projects", section: "Navigation", icon: Briefcase, action: () => scrollTo("#projects") },
-    { id: "leadership", label: "Go to Leadership", section: "Navigation", icon: Heart, action: () => scrollTo("#leadership") },
+    { id: "leadership", label: "Go to Extracurriculars", section: "Navigation", icon: Heart, action: () => scrollTo("#leadership") },
     { id: "contact", label: "Go to Contact", section: "Navigation", icon: Mail, action: () => scrollTo("#contact") },
     { id: "hero", label: "Go to Top", section: "Navigation", icon: FileText, action: () => scrollTo("#hero") },
     { id: "resume", label: "Download Resume", section: "Actions", icon: FileText, action: () => window.open("/resume.pdf", "_blank") },

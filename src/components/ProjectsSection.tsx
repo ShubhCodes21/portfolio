@@ -22,38 +22,51 @@ interface Project {
 
 const projects: Project[] = [
   {
+    filename: "plbn-ai-chatbot.md",
+    title: "Padhoge Likhoge Banoge Nawaab",
+    status: "⟳ IN-DEVELOPMENT",
+    statusColor: "text-syntax-type border-syntax-type",
+    role: "Developer & Architect",
+    year: "2026",
+    description:
+      "Full-stack AI study agent with a Student State Model (Goals + Behaviour + Performance + Constraints) for real-time personalization. Behaviour-driven engine adapts study plans using spaced repetition, weak-area detection, and engagement signals. Includes modules: Summarizer (PDF/PPT → notes), VidBrief (YouTube → study material), StudyWise (adaptive plans), CodeBreaker (code explanation + viva prep), and a Memory Layer & Reflection Engine.",
+    tech: ["Java", "Spring Boot", "PostgreSQL", "MongoDB", "Vector Embeddings", "LLMs"],
+    featured: true,
+  },
+  {
     filename: "pocket-survivor.md",
     title: "Pocket Survivor",
-    status: "\u2713 COMPLETED",
+    status: "✓ COMPLETED",
     statusColor: "text-accent-green border-accent-green",
-    role: "Lead Developer & Architect",
+    role: "Developer & Architect",
     year: "2025",
     description:
-      "Full-stack expense tracker for students with emotional spending markers. Engineered to solve financial friction for day scholars by innovating beyond generic trackers \u2014 accounts for the *why* behind spending, not just the *what*.",
+      "Full-stack expense tracker for students with emotional spending markers. Engineered to solve financial friction for day scholars by innovating beyond generic trackers — accounts for the *why* behind spending, not just the *what*. Utilized AI tools to layout the backend service layer and generate comprehensive unit tests.",
     tech: ["Java", "Spring Boot", "SQL"],
     github: "https://github.com/ShubhCodes21",
-    featured: true,
     image: "/projects/pocket-survivor.png",
   },
   {
-    filename: "menu-management.md",
-    title: "Menu Management System",
-    status: "\u2713 SHIPPED",
+    filename: "lex-assist.md",
+    title: "Lex Assist",
+    status: "✓ COMPLETED",
     statusColor: "text-accent-green border-accent-green",
-    role: "Lead Developer",
-    year: "2023",
+    role: "Team Contributor",
+    year: "2026",
     description:
-      "Peer-to-peer task delegation platform with modular feature integration. Coordinated team strengths for smooth integration into intuitive UX.",
+      "System for automated legal document analysis. Contributed backend logic for parsing, structuring, and extracting insights with NLP-based summarization and information retrieval. Features clause/entity extraction and automated summarization — designed for legal practitioners and paralegals to cut manual review time.",
+    tech: ["NLP", "Backend"],
   },
   {
-    filename: "chrome-dino.md",
-    title: "Enhanced Chrome Dino Game",
-    status: "\u2713 SHIPPED",
+    filename: "network-qos.md",
+    title: "Predictive Network QoS Modelling",
+    status: "✓ COMPLETED",
     statusColor: "text-accent-green border-accent-green",
-    role: "Technical Contributor",
-    year: "2024",
+    role: "Research Contributor",
+    year: "2025–2026",
     description:
-      "Performance-optimized browser game with advanced mechanics and optimized game logic.",
+      "Predictive modelling of network jitter using PCAP traces and ML. Built a data pipeline to extract time-based and statistical features (inter-arrival time, packet delay variation) and engineered ML models correlating traffic patterns with jitter outcomes — enabling proactive QoS optimization instead of reactive monitoring.",
+    tech: ["Python", "Machine Learning", "PCAP", "Feature Engineering"],
   },
 ];
 

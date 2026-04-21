@@ -45,21 +45,21 @@ const codeLines: CodeLine[] = [
       { text: "[", color: "text-text-primary" },
     ],
   },
-  { text: '    "self-directed",', color: "text-syntax-string" },
-  { text: '    "high-velocity innovator",', color: "text-syntax-string" },
-  { text: '    "context-aware leader"', color: "text-syntax-string" },
+  { text: '    "problem-driven",', color: "text-syntax-string" },
+  { text: '    "fast executor",', color: "text-syntax-string" },
+  { text: '    "strong ownership"', color: "text-syntax-string" },
   { text: "  ],", color: "text-text-primary" },
   {
     parts: [
       { text: '  mission: ', color: "text-text-primary" },
-      { text: '"Bridging technical architecture with "', color: "text-syntax-string" },
+      { text: '"Building scalable, problem-driven systems "', color: "text-syntax-string" },
       { text: " +", color: "text-text-primary" },
     ],
   },
   {
     parts: [
       { text: '           ', color: "" },
-      { text: '"empathetic, business-centric outcomes."', color: "text-syntax-string" },
+      { text: '"with strong ownership and fast execution."', color: "text-syntax-string" },
       { text: ",", color: "text-text-primary" },
     ],
   },
