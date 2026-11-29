@@ -14,6 +14,7 @@ interface Project {
   role: string;
   year: string;
   description: string;
+  highlights?: string[];
   tech?: string[];
   github?: string;
   featured?: boolean;
@@ -21,6 +22,55 @@ interface Project {
 }
 
 const projects: Project[] = [
+  {
+    filename: "ticketpilot.md",
+    title: "TicketPilot: AI Support Ticket Triage",
+    status: "✓ COMPLETED",
+    statusColor: "text-accent-green border-accent-green",
+    role: "Personal Project",
+    year: "Sept 2026 – Nov 2026",
+    description:
+      "Event-driven support platform where a Spring Boot ticket service publishes to RabbitMQ and a Python worker classifies, prioritises and drafts grounded replies. Human agents approve, edit or reject every draft before it is sent.",
+    highlights: [
+      "Three-tier model routing: a TF-IDF + logistic regression classifier handles confident cases, low-confidence tickets go to Claude Haiku, and Sonnet drafts only complaints and urgent cases. Accuracy, latency and cost per ticket compared against an LLM-only baseline.",
+      "Built for failure with retries, a dead-letter queue, timeouts and a classifier-only fallback when the LLM is unavailable.",
+      "Packaged as Docker Compose services with GitHub Actions CI and per-ticket cost tracking in Langfuse.",
+    ],
+    tech: ["Java 21", "Spring Boot", "RabbitMQ", "Python", "FastAPI", "scikit-learn", "Anthropic API", "PostgreSQL", "pgvector", "Docker", "GitHub Actions"],
+    featured: true,
+  },
+  {
+    filename: "intake-assist.md",
+    title: "IntakeAssist: Multilingual Clinic Intake Agent",
+    status: "✓ COMPLETED",
+    statusColor: "text-accent-green border-accent-green",
+    role: "Personal Project",
+    year: "Mar 2026 – Apr 2026",
+    description:
+      "LangGraph agent that interviews patients in English, Hindi and Hinglish before consultation, asking targeted follow-ups until a structured history is complete, then handing it to a doctor for approval through a human-in-the-loop interrupt.",
+    highlights: [
+      "Tools for medication normalisation and past-visit lookup, with a PostgreSQL checkpointer for persistent state.",
+      "Output guard that blocks diagnosis or dosing advice.",
+      "Evaluated end to end with an LLM patient simulator over synthetic conversations, measuring extraction accuracy, red-flag recall and safety leaks. Traced in Langfuse and served via FastAPI.",
+    ],
+    tech: ["Python", "LangGraph", "LangChain", "Anthropic API", "FastAPI", "PostgreSQL", "Pydantic", "Langfuse", "Docker"],
+  },
+  {
+    filename: "clauselens.md",
+    title: "ClauseLens: Rental Agreement Review RAG Assistant",
+    status: "✓ COMPLETED",
+    statusColor: "text-accent-green border-accent-green",
+    role: "Personal Project",
+    year: "Jan 2026 – Feb 2026",
+    description:
+      "RAG assistant for reviewing a portfolio of Indian rental agreements. It answers clause questions in English or Hindi with citations to the exact source passage, and routes portfolio-wide queries to validated SQL filters over extracted clauses.",
+    highlights: [
+      "Hybrid retrieval (pgvector semantic + Postgres full-text) fused with Reciprocal Rank Fusion and cross-encoder reranking, benchmarked against vector-only search on an evaluation set built from known ground truth.",
+      "Extracted 10 clause types into Pydantic-validated tables with risk flags validated with a practising advocate.",
+      "Evaluated with Ragas, traced in Langfuse, and packaged with Docker Compose.",
+    ],
+    tech: ["Python", "FastAPI", "LangChain", "PostgreSQL", "pgvector", "Sentence Transformers", "Anthropic API", "Ragas", "Langfuse", "Docker"],
+  },
   {
     filename: "plbn-ai-chatbot.md",
     title: "Padhoge Likhoge Banoge Nawaab",
@@ -31,7 +81,6 @@ const projects: Project[] = [
     description:
       "Full-stack AI study agent with a Student State Model (Goals + Behaviour + Performance + Constraints) for real-time personalization. Behaviour-driven engine adapts study plans using spaced repetition, weak-area detection, and engagement signals. Includes modules: Summarizer (PDF/PPT → notes), VidBrief (YouTube → study material), StudyWise (adaptive plans), CodeBreaker (code explanation + viva prep), and a Memory Layer & Reflection Engine.",
     tech: ["Java", "Spring Boot", "PostgreSQL", "MongoDB", "Vector Embeddings", "LLMs"],
-    featured: true,
   },
   {
     filename: "pocket-survivor.md",
@@ -136,6 +185,17 @@ export default function ProjectsSection() {
                       </div>
                     )}
                     <p className="text-text-primary leading-relaxed">{project.description}</p>
+
+                    {project.highlights && (
+                      <ul className="space-y-1.5">
+                        {project.highlights.map((h) => (
+                          <li key={h} className="flex gap-2 text-text-primary leading-relaxed">
+                            <span className="text-accent-green shrink-0">-</span>
+                            <span>{h}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
 
                     {project.tech && (
                       <div className="flex flex-wrap gap-2">
