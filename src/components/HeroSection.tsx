@@ -27,7 +27,7 @@ export default function HeroSection() {
     },
     {
       prompt: "cat tagline.txt",
-      output: "Aspiring Backend Developer crafting scalable systems\nwith Java & Spring Boot",
+      output: "AI & Backend Engineer building RAG assistants, agents\nand LLM pipelines with Python, Java & Spring Boot",
       delay: 0,
     },
     {
@@ -37,7 +37,7 @@ export default function HeroSection() {
     },
     {
       prompt: "echo $STATUS",
-      output: "Currently building Padhoge Likhoge Banoge Nawaab",
+      output: "Final-year CSE @ SRM · open to full-time roles",
       delay: 0,
     },
     {

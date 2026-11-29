@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shubh Agarwal — Backend Developer",
+  title: "Shubh Agarwal — AI & Backend Engineer",
   description:
-    "Aspiring Backend Developer crafting scalable systems with Java & Spring Boot. Portfolio styled as a terminal/IDE interface.",
-  keywords: ["Shubh Agarwal", "Backend Developer", "Java", "Spring Boot", "Portfolio"],
+    "AI & Backend Engineer building RAG assistants, AI agents and LLM pipelines with Python, LangGraph, FastAPI and Spring Boot. Portfolio styled as a terminal/IDE interface.",
+  keywords: ["Shubh Agarwal", "AI Engineer", "Backend Developer", "RAG", "LangGraph", "LLM", "Python", "Java", "Spring Boot", "Portfolio"],
   authors: [{ name: "Shubh Agarwal" }],
   openGraph: {
-    title: "Shubh Agarwal — Backend Developer",
-    description: "Aspiring Backend Developer crafting scalable systems with Java & Spring Boot.",
+    title: "Shubh Agarwal — AI & Backend Engineer",
+    description: "AI & Backend Engineer building RAG assistants, AI agents and LLM pipelines with Python, LangGraph, FastAPI and Spring Boot.",
     type: "website",
     locale: "en_US",
     images: [
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
         url: "/og",
         width: 1200,
         height: 630,
-        alt: "Shubh Agarwal — Backend Developer",
+        alt: "Shubh Agarwal — AI & Backend Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shubh Agarwal — Backend Developer",
-    description: "Aspiring Backend Developer crafting scalable systems with Java & Spring Boot.",
+    title: "Shubh Agarwal — AI & Backend Engineer",
+    description: "AI & Backend Engineer building RAG assistants, AI agents and LLM pipelines with Python, LangGraph, FastAPI and Spring Boot.",
     images: ["/og"],
   },
 };

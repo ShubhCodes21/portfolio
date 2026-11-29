@@ -8,29 +8,44 @@ type CodeLine =
   | { text: string; color: string }
   | { parts: { text: string; color: string }[] };
 
+const K = "text-syntax-number";
+const S = "text-syntax-string";
+const P = "text-text-primary";
+
+const arrayLine = (key: string, items: string[], last = false): CodeLine => ({
+  parts: [
+    { text: `    "${key}"`, color: K },
+    { text: ": [", color: P },
+    ...items.flatMap((item, i) => [
+      { text: `"${item}"`, color: S },
+      ...(i < items.length - 1 ? [{ text: ", ", color: P }] : []),
+    ]),
+    { text: last ? "]" : "],", color: P },
+  ],
+});
+
 const jsonLines: CodeLine[] = [
-  { text: "{", color: "text-text-primary" },
-  { parts: [{ text: '  "name"', color: "text-syntax-number" }, { text: ": ", color: "text-text-primary" }, { text: '"shubh-agarwal"', color: "text-syntax-string" }, { text: ",", color: "text-text-primary" }] },
-  { parts: [{ text: '  "version"', color: "text-syntax-number" }, { text: ": ", color: "text-text-primary" }, { text: '"2.0.0"', color: "text-syntax-string" }, { text: ",", color: "text-text-primary" }] },
-  { parts: [{ text: '  "dependencies"', color: "text-syntax-number" }, { text: ": {", color: "text-text-primary" }] },
-  { parts: [{ text: '    "languages"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Java 17/21"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"SQL"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"HTML"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"CSS"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "frameworks"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Spring Boot"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "databases"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"PostgreSQL"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"MySQL"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "backend"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"REST API Design"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Service Layer Architecture"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Database Schema Design"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "ai-ml"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Feature Engineering"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Supervised Learning"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Model Evaluation"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "llm-systems"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Prompt Engineering"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"AI Agent Workflows"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Semantic Memory Systems"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "nlp"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Text Summarization"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Information Extraction"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "data-processing"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Data Pipelines"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Statistical Feature Extraction"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "tools"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"Git"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Postman"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Maven"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Docker"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Render"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "ide"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"IntelliJ IDEA"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"VS Code"', color: "text-syntax-string" }, { text: "],", color: "text-text-primary" }] },
-  { parts: [{ text: '    "ai-augmented"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }, { text: '"GitHub Copilot"', color: "text-syntax-string" }, { text: ", ", color: "text-text-primary" }, { text: '"Claude"', color: "text-syntax-string" }, { text: "]", color: "text-text-primary" }] },
-  { text: "  },", color: "text-text-primary" },
-  { parts: [{ text: '  "fundamentals"', color: "text-syntax-number" }, { text: ": [", color: "text-text-primary" }] },
-  { parts: [{ text: '    "Data Structures & Algorithms"', color: "text-syntax-string" }, { text: ",", color: "text-text-primary" }] },
-  { parts: [{ text: '    "Computational & Discrete Mathematics"', color: "text-syntax-string" }, { text: ",", color: "text-text-primary" }] },
-  { parts: [{ text: '    "Machine Learning"', color: "text-syntax-string" }] },
-  { text: "  ]", color: "text-text-primary" },
-  { text: "}", color: "text-text-primary" },
+  { text: "{", color: P },
+  { parts: [{ text: '  "name"', color: K }, { text: ": ", color: P }, { text: '"shubh-agarwal"', color: S }, { text: ",", color: P }] },
+  { parts: [{ text: '  "version"', color: K }, { text: ": ", color: P }, { text: '"3.0.0"', color: S }, { text: ",", color: P }] },
+  { parts: [{ text: '  "dependencies"', color: K }, { text: ": {", color: P }] },
+  arrayLine("languages", ["Python", "Java", "SQL"]),
+  arrayLine("rag", ["Chunking", "Hybrid Search", "Reranking", "Structured Outputs"]),
+  arrayLine("agents", ["LangGraph", "Tool Calling", "Human-in-the-Loop", "Guardrails"]),
+  arrayLine("llm-ops", ["Prompt Engineering", "Tiered Model Routing", "Ragas", "Langfuse"]),
+  arrayLine("frameworks", ["FastAPI", "LangChain", "LangGraph", "Anthropic SDK", "Spring Boot"]),
+  arrayLine("ml", ["Sentence Transformers", "scikit-learn", "PyTorch", "pandas", "NumPy"]),
+  arrayLine("data", ["PostgreSQL", "pgvector", "MySQL", "RabbitMQ"]),
+  arrayLine("infra", ["Docker", "Docker Compose", "GitHub Actions"], true),
+  { text: "  },", color: P },
+  { parts: [{ text: '  "fundamentals"', color: K }, { text: ": [", color: P }] },
+  { parts: [{ text: '    "Data Structures & Algorithms"', color: S }, { text: ",", color: P }] },
+  { parts: [{ text: '    "Database Management Systems"', color: S }, { text: ",", color: P }] },
+  { parts: [{ text: '    "Operating Systems"', color: S }, { text: ",", color: P }] },
+  { parts: [{ text: '    "Computer Networks"', color: S }, { text: ",", color: P }] },
+  { parts: [{ text: '    "Machine Learning"', color: S }] },
+  { text: "  ]", color: P },
+  { text: "}", color: P },
 ];
 
 export default function SkillsSection() {

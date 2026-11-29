@@ -33,6 +33,14 @@ export default function EducationSection() {
               <div className="mt-3 pl-4">
                 <div className="text-text-bright font-bold">B.Tech in Computer Science &amp; Engineering</div>
                 <div className="text-text-muted">SRM Institute of Science &amp; Technology, KTR, Chennai</div>
+                <div className="text-text-primary mt-1">
+                  <span className="text-text-muted">CGPA: </span>
+                  <span className="text-syntax-number">7.9/10</span>
+                </div>
+                <div className="text-text-primary mt-1">
+                  <span className="text-text-muted">Coursework: </span>
+                  Data Structures &amp; Algorithms, Database Management Systems, Operating Systems, Computer Networks, Machine Learning
+                </div>
               </div>
             </div>
           </div>

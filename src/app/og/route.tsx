@@ -32,7 +32,7 @@ export async function GET() {
             Shubh Agarwal
           </div>
           <div style={{ color: "#8b949e", fontSize: "24px" }}>
-            Backend Developer &bull; Java &bull; Spring Boot
+            AI &amp; Backend Engineer &bull; RAG &bull; Agents
           </div>
           <div
             style={{

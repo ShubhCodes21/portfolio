@@ -28,14 +28,14 @@ const codeLines: CodeLine[] = [
   {
     parts: [
       { text: '  role: ', color: "text-syntax-string" },
-      { text: '"Backend Developer"', color: "text-syntax-string" },
+      { text: '"AI & Backend Engineer"', color: "text-syntax-string" },
       { text: ",", color: "text-text-primary" },
     ],
   },
   {
     parts: [
       { text: "  focus: ", color: "text-text-primary" },
-      { text: '["Java", "Spring Boot", "SQL"]', color: "text-syntax-string" },
+      { text: '["RAG", "AI Agents", "LLM Evaluation", "Backend Systems"]', color: "text-syntax-string" },
       { text: ",", color: "text-text-primary" },
     ],
   },
@@ -52,14 +52,14 @@ const codeLines: CodeLine[] = [
   {
     parts: [
       { text: '  mission: ', color: "text-text-primary" },
-      { text: '"Building scalable, problem-driven systems "', color: "text-syntax-string" },
+      { text: '"Building reliable LLM-powered systems that are "', color: "text-syntax-string" },
       { text: " +", color: "text-text-primary" },
     ],
   },
   {
     parts: [
       { text: '           ', color: "" },
-      { text: '"with strong ownership and fast execution."', color: "text-syntax-string" },
+      { text: '"grounded, evaluated and production-ready."', color: "text-syntax-string" },
       { text: ",", color: "text-text-primary" },
     ],
   },

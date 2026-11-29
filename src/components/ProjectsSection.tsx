@@ -70,17 +70,7 @@ const projects: Project[] = [
       "Evaluated with Ragas, traced in Langfuse, and packaged with Docker Compose.",
     ],
     tech: ["Python", "FastAPI", "LangChain", "PostgreSQL", "pgvector", "Sentence Transformers", "Anthropic API", "Ragas", "Langfuse", "Docker"],
-  },
-  {
-    filename: "plbn-ai-chatbot.md",
-    title: "Padhoge Likhoge Banoge Nawaab",
-    status: "⟳ IN-DEVELOPMENT",
-    statusColor: "text-syntax-type border-syntax-type",
-    role: "Developer & Architect",
-    year: "2026",
-    description:
-      "Full-stack AI study agent with a Student State Model (Goals + Behaviour + Performance + Constraints) for real-time personalization. Behaviour-driven engine adapts study plans using spaced repetition, weak-area detection, and engagement signals. Includes modules: Summarizer (PDF/PPT → notes), VidBrief (YouTube → study material), StudyWise (adaptive plans), CodeBreaker (code explanation + viva prep), and a Memory Layer & Reflection Engine.",
-    tech: ["Java", "Spring Boot", "PostgreSQL", "MongoDB", "Vector Embeddings", "LLMs"],
+    featured: true,
   },
   {
     filename: "pocket-survivor.md",
